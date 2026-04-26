@@ -1,0 +1,2 @@
+# YAMIN
+Hidup yg indah
